@@ -1,0 +1,338 @@
+/* ======================== VARIABLES ======================== */
+/* ======================== VARIABLES ======================== */
+:root {
+  --primary-color: #004aad;
+  --primary-hover: #1a6fff;
+  --secondary-color: #001f4d;
+  --dark-color: #1e1e1e;
+  --light-color: #ffffff;
+}
+
+/* ======================== GLOBAL ======================== */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* ======================== NAVBAR ======================== */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--primary-color) !important;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand span {
+  color: #fff;
+  margin-left: 5px;
+}
+
+.nav-link {
+  color: #eee !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+/* ======================== BOUTON NAV ======================== */
+.navbar .btn-devis-nav {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.navbar .btn-devis-nav:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  color: #fff;
+}
+
+/* ======================== HERO ======================== */
+header, .page-header {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  text-align: center;
+}
+
+.page-header {
+  background: var(--secondary-color);
+  color: white;
+  padding: 100px 0 60px 0;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+}
+
+.page-header p {
+  font-size: 1.2rem;
+}
+
+/* Background slider */
+.background-slide {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+  z-index: 0;
+}
+
+.background-slide.active {
+  opacity: 1;
+}
+
+.overlay {
+  position: absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ======================== BOUTONS HERO ======================== */
+.btn-devis {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px;
+  transition: all 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 74, 173, 0.4);
+}
+
+.btn-devis:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(26,111,255,0.5);
+  color: orange;
+}
+
+.btn-devis i {
+  margin-right: 8px;
+  transition: transform 0.3s ease;
+}
+
+.btn-devis:hover i {
+  transform: rotate(20deg) scale(1.1);
+}
+
+/* ======================== SECTIONS ======================== */
+section {
+  padding: 50px 0;
+}
+
+.title-section {
+  font-size: 2rem;
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ======================== DOMAINES / CARDS ======================== */
+.expertise-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.expertise-card:hover {
+  transform: translateY(-10px);
+}
+
+.expertise-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ======================== ABOUT ======================== */
+.about {
+  background-color: #f9fafc;
+}
+
+.about p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* ======================== PROJETS / CAROUSEL ======================== */
+.projets {
+  background-color:#fff;
+  position: relative;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,0.5);
+  border-radius: 15px;
+  padding: 15px;
+  bottom: 20px;
+}
+
+.carousel-caption h5 {
+  color: var(--primary-color);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.carousel-caption p {
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+/* ======================== POURQUOI NOUS CHOISIR ======================== */
+#why-choose-us {
+  background: #f4f7fc;
+}
+
+#why-choose-us .card {
+  margin-bottom: 20px;
+}
+
+/* ======================== FORMULAIRE DE CONTACT ======================== */
+.contact-form {
+  background: #f9fafc;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease;
+}
+
+.contact-form:hover {
+  transform: translateY(-5px);
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.contact-form button {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Contact info icon */
+.contact-info i {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-right: 10px;
+}
+
+/* ======================== FOOTER ======================== */
+footer {
+  background: var(--secondary-color);
+  color: #ccc;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.footer h6, .footer h5 {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer a:hover {
+  color: var(--primary-color) !important;
+  transition: color 0.3s ease;
+}
+
+.footer i {
+  transition: transform 0.3s;
+}
+
+.footer i:hover {
+  transform: scale(1.2);
+}
+
+/* ======================== ANIMATIONS SCROLL ======================== */
+.hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease-out;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.page-header {
+  background: var(--secondary-color);
+  color: white;
+  padding: 60px 0; /* réduit le padding pour une hauteur moindre */
+  text-align: center;
+  height: 50vh; /* réduit la hauteur de 100vh à 50vh */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centre verticalement le contenu */
+}
+.page-header h1 { font-size: 2.5rem; }
+.page-header p { font-size: 1rem; }
+
+
